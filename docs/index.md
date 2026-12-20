@@ -24,7 +24,7 @@ No debate, mande o link da página, não um print: quem recebe pode conferir a f
 - **"Lula criou 37 impostos."** Veja [Os impostos do Lula 3](temas/impostos-do-lula-3.md): o número vem de uma lista da Exame em que 10 itens nunca valeram e outros são a reforma tributária e a volta dos impostos que Bolsonaro zerou na eleição. A maior parte do resto recai sobre fundos dos super-ricos, offshores, bancos, bets e multinacionais, e 10 milhões de pessoas deixaram de pagar Imposto de Renda em 2026.
 - **"O governo Lula é pior."** Veja a [Comparação Bolsonaro x Lula 3](comparacao-bolsonaro-lula3.md): 82 indicadores oficiais, com o que melhorou e o que piorou.
 
-[Veja as 26 respostas, por assunto →](respostas-para-debate.md)
+[Veja as 28 respostas, por assunto →](respostas-para-debate.md)
 
 [E as 38 respostas à crítica pela esquerda, com quem disse e quando →](respostas-a-critica-pela-esquerda.md)
 

@@ -39,6 +39,13 @@ Em 16/10/2026, com Lula presente, o Congresso promulgou a emenda que acaba com a
 - [Os Simpsons e a terceirização – Facebook](https://www.facebook.com/krisnaribeiro/videos/1062605060419594/): a sátira em vídeo
 - [Protesto em Brasília contra a terceirização tem cassetete, spray e confronto – UOL Notícias (Facebook)](https://www.facebook.com/UOLNoticias/videos/1085686491446166/): até um deputado foi atingido
 
+## O trabalhador não custa o dobro
+
+A conta de que um empregado custa 1,7 vez o salário, ou o dobro dele, chama de "custo" o dinheiro que é do próprio trabalhador. Ela voltou em dezembro de 2026, na fala de um comentarista rebatida pelo canal [Desmascarando, 19/12/2026](https://youtu.be/1nezhR5wOo8?t=479).
+
+- 📄 [Encargos sociais e desoneração da folha de pagamentos – Dieese, nota técnica 101, 07/2011](https://www.dieese.org.br/notatecnica/2011/notatec101Desoneracao.pdf): com salário de R$ 1.000, a empresa gasta R$ 1.538, mas R$ 1.229,11 são do trabalhador: salário, 13º, um terço de férias, FGTS e verbas rescisórias. Os encargos de verdade, como INSS, seguro de acidentes, salário-educação e Sistema S, somam R$ 308,89, ou 25,1% da remuneração. Para chegar a 102%, a conta de José Pastore, "destacado assessor empresarial", põe na lista de encargos até as férias, os feriados e o descanso semanal
+- [Dieese conclui que encargos sociais representam 25,1% dos salários – InfoMoney, 16/01/2008](https://www.infomoney.com.br/?p=7400): "Não faz sentido o discurso dos empresários de que os encargos representam 102% dos salários", disse o técnico Carlindo Rodrigues de Oliveira
+
 ## Impostos / Carga tributária
 
 - [Compra de supermercado, Dilma ou Alckmin? – Obviedades (Facebook)](https://www.facebook.com/Obviedades/photos/a.398654340206415.91675.398598543545328/935162833222227/?type=3&theater): os impostos estaduais de São Paulo no preço da comida, segundo o post
