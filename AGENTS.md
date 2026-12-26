@@ -28,6 +28,8 @@ Site estático em **MkDocs Material** (`mkdocs.yml`), publicado no GitHub Pages 
 - **Tom combativo em todo item**: cada frase confronta uma narrativa, dizendo o que o fato desmente, expõe ou prova, com verbo direto e contraste explícito. Exemplo: "Flávio dizia que nunca tinha entrado em avião de Vorcaro, mas voou com a família num jato em que a empresa do banqueiro tinha um terço". Vale também para títulos, resumos e descrições na página inicial.
     - O tom não afrouxa a checagem: citação literal, nada além do que a fonte sustenta, e a ressalva factual essencial continua, em poucas palavras. Adjetivo só quando o fato o sustenta. Quem combate com um fato errado entrega a vitória ao outro lado.
     - O site não se declara pró-Lula ou pró-PT com todas as letras: o lado aparece pelo combate às mentiras, não por rótulo.
+- **Fato novo só entra com motivo claro**: o site não é noticiário. Uma notícia só vira item, ou atualiza um item, se servir a pelo menos um destes motivos: favorecer o governo do PT, derrubar narrativa da mídia que virou senso comum, expor o lawfare contra o PT ou expor a violência contra o PT. Página com data antiga ou caso que andou não é motivo para mexer.
+    - **Toda violência contra o PT entra**: assassinato, agressão, ameaça, plano de atentado e ataque a sede ou ato, contra dirigentes, eleitos, militantes e apoiadores, com data, fonte e o que a polícia apurou. Motivação ou autoria sem confirmação entra atribuída a quem a afirma. Caso em que a polícia descartou o motivo político fica fora.
 - **Formatos de item**:
     - Lista de links: `[título curto – Veículo, DD/MM/AAAA](url): o que isso desmente ou prova`.
     - Linha do tempo: `- **DD/MM/AAAA — título curto:** texto ([Veículo, DD/MM/AAAA](url))`.
