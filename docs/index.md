@@ -53,8 +53,8 @@ No debate, mande o link da página, não um print: quem recebe pode conferir a f
 - [Lawfare](temas/lawfare/index.md): o direito como arma, da condução coercitiva de Lula à delação de Palocci solta na eleição, o reitor que se matou, o FBI em Curitiba e por que o caso de Bolsonaro é o avesso do de Lula
 - [Farsa da Lava Jato](temas/farsa-da-lava-jato.md): o grampo ilegal, o PowerPoint, o juiz premiado e aplaudido pela imprensa, os juízes que condenaram Lula, Moro no governo Bolsonaro e as condenações anuladas
 - [Farsa do Mensalão do PT](temas/farsa-do-mensalao.md): a acusação de Jefferson, o "domínio do fato", a absolvição de quadrilha e o mensalão tucano
-- [Caso Lulinha](temas/caso-lulinha.md): o que a investigação tem e as fragilidades da acusação
-- [Os poupados pela Justiça](temas/poupados-pela-justica.md): Paulo Guedes com a investigação trancada e a offshore arquivada como "indiscreto propósito", Temer salvo pela Câmara, Aécio pelo Senado, e Lula 580 dias preso
+- [Caso Lulinha](temas/caso-lulinha.md): a PF escreveu que não havia indício de envolvimento direto dele na fraude dos aposentados, e os inquéritos abertos a dois meses da eleição viraram munição de campanha e seguem sem denúncia
+- [Os poupados pela Justiça](temas/poupados-pela-justica.md): Paulo Guedes com a investigação trancada, a offshore arquivada como "indiscreto propósito" e o indiciamento no caso das criptomoedas, Temer salvo pela Câmara, Aécio pelo Senado, e Lula 580 dias preso
 
 ### Acervo principal
 
