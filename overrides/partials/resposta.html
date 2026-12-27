@@ -1,0 +1,12 @@
+{#- Botões de cada resposta para debate; quem os põe é hooks/respostas_com_link.py.
+    Não usar outro <span> aqui dentro: a busca voltaria a indexar o texto depois dele. -#}
+<span class="wp-resposta" data-search-exclude>
+  <a href="https://api.whatsapp.com/send?text={{ (pergunta ~ ' Veja a resposta, com as fontes: ' ~ link) | urlencode }}" target="_blank" rel="noopener" aria-label="Enviar pelo WhatsApp: {{ frase | e }}">
+    {% include ".icons/fontawesome/brands/whatsapp.svg" %}
+    Enviar pelo WhatsApp
+  </a>
+  <button type="button" data-clipboard-text="{{ link }}" aria-label="Copiar link: {{ frase | e }}">
+    {% include ".icons/material/link-variant.svg" %}
+    Copiar link
+  </button>
+</span>

@@ -108,7 +108,7 @@ A conta de que um empregado custa 1,7 vez o salário, ou o dobro dele, chama de 
 ## Reforma política
 
 - [Você acha que vive numa democracia? – Facebook, 28/04/2016](https://www.facebook.com/ExpDoMundo/videos/1085119484865187/): os problemas do sistema político, segundo o vídeo
-- [Contra a reforma política, Globo fomenta corrupção – Brasil 247](http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm): a emissora contra o fim do financiamento empresarial, segundo o site · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/midiatech/175788/Contra-reforma-pol%C3%ADtica-Globo-fomenta-corrup%C3%A7%C3%A3o.htm)
+- [Contra a reforma política, Globo fomenta corrupção – Brasil 247, 04/04/2015](https://www.brasil247.com/midia/contra-reforma-politica-globo-fomenta-corrupcao/): a emissora contra o fim do financiamento empresarial, segundo o site
 
 ## Penas mais duras no governo Lula
 

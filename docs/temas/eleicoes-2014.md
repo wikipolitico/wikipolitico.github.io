@@ -40,7 +40,7 @@
 
 - [Dilma Presidenta, programa eleitoral do 2º turno – YouTube, 19/10/2014](https://www.youtube.com/watch?v=9VZ7c76ssNY): o programa de Dilma no segundo turno
 - [Sabesp: festa em Nova York com acionistas, seca em SP – SPressoBR (YouTube), 25/11/2014](https://www.youtube.com/watch?v=Jdl0VvsR6zk): a empresa do governo Alckmin festejava com acionistas enquanto faltava água em São Paulo, segundo o vídeo
-- [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca – Brasil 247](http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R): depois da eleição, o tucano foi pedir dinheiro ao governo federal para enfrentar a falta de água · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/sp247/160026/Alckmin-pede-R)
+- [Alckmin pede R$ 3,5 bilhões para Dilma contra a seca – Brasil 247, 10/11/2014](https://www.brasil247.com/geral/alckmin-pede-r-3-5-bilhoes-para-dilma-contra-a-seca/): depois da eleição, o tucano foi pedir dinheiro ao governo federal para enfrentar a falta de água
 
 ## O custo da campanha
 

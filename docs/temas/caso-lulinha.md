@@ -67,7 +67,7 @@ Fábio Luís Lula da Silva, o Lulinha, filho mais velho de Lula, e a lobista Rob
 
 Muito antes dos inquéritos de 2026, Lulinha já era alvo de boatos: o "casarão", a fazenda e os aviões das correntes de internet.
 
-- [Polícia apura mentiras na rede contra filho de Lula – Brasil 247](http://www.brasil247.com/pt/247/brasil/117566/Pol%C3%ADcia-apura-mentiras-na-rede-contra-filho-de-Lula.htm): a investigação sobre os boatos · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/brasil/117566/Pol%C3%ADcia-apura-mentiras-na-rede-contra-filho-de-Lula.htm)
+- [Polícia apura mentiras na rede contra filho de Lula – Brasil 247, 11/10/2013](https://www.brasil247.com/brasil/policia-apura-mentiras-na-rede-contra-filho-de-lula/): a investigação sobre os boatos
 - [A ação de Lulinha contra os que o atacam na rede – Viomundo, 12/10/2013](http://www.viomundo.com.br/denuncias/a-acao-de-lulinha-contra-os-que-o-atacam-na-rede.html): o "casarão" das correntes de internet é a sede da Esalq, a escola de agricultura da USP em Piracicaba, e a fazenda e os aviões também eram inventados
 - [A farsa midiática contra o filho de Lula – Nossa Política, 10/2015](http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/): a cobertura da imprensa, segundo o site · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://nossapolitica.net/2015/10/farsa-midiatica-contra-filho-lula/)
 

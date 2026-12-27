@@ -19,7 +19,7 @@ Em ordem de antiguidade no tribunal. Entre parênteses, quem indicou e o ano da 
 
 ## O STF e o golpe de 1964
 
-- [Senadora Ana Amélia, não se alegre: o STF apoiou o golpe de 1964 – Eduardo Guimarães, Brasil 247](http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm): o Supremo diante do golpe, segundo o colunista · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/colunistas/eduardoguimaraes/249699/Senadora-Ana-Am%C3%A9lia-n%C3%A3o-se-alegre-STF-apoiou-o-golpe-de-1964.htm)
+- [Senadora Ana Amélia, não se alegre: o STF apoiou o golpe de 1964 – Eduardo Guimarães, Brasil 247, 14/08/2016](https://www.brasil247.com/blog/senadora-ana-amelia-nao-se-alegre-stf-apoiou-o-golpe-de-1964/): o Supremo diante do golpe, segundo o colunista
 - Mais sobre o período na página [Ditadura Militar de 64](../ditadura-militar-de-64.md).
 
 ## Ex-ministros

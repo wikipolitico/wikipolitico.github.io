@@ -37,10 +37,44 @@
   content: "🕐 ";
 }
 
-/* Nota destacada quando se chega a ela por um link da tabela */
+/* Item destacado quando se chega a ele por um link */
 li:target {
   background: var(--md-accent-fg-color--transparent);
   border-radius: 0.2rem;
+  box-shadow: 0 0 0 0.25rem var(--md-accent-fg-color--transparent);
+}
+
+/* Enviar e copiar o link de cada resposta para debate */
+.wp-resposta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+li:target .wp-resposta {
+  color: inherit;
+}
+
+.wp-resposta :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 1.6rem;
+  line-height: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.wp-resposta :is(a, button):is(:hover, :focus-visible) {
+  color: var(--md-accent-fg-color);
+}
+
+.wp-resposta svg {
+  width: 1.1em;
+  height: 1.1em;
+  fill: currentColor;
 }
 
 /* Placar das eleições: barras de composição e números de destaque.

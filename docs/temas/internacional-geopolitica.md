@@ -82,7 +82,7 @@ A tese que une estes links é que o Brasil do BRICS e do pré-sal operado pela P
 ## Verdades sobre as guerras
 
 - [Guerras Sujas (Dirty Wars) – documentário](http://dirtywars.org/the-film): as operações secretas americanas no mundo · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://dirtywars.org/the-film)
-- [Blair pede desculpas pela invasão do Iraque – Brasil 247](http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm): o ex-primeiro-ministro britânico sobre a guerra · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/mundo/202340/Blair-pede-desculpas-pela-invas%C3%A3o-do-Iraque.htm)
+- [Blair pede desculpas pela invasão do Iraque – Brasil 247, 25/10/2015](https://www.brasil247.com/mundo/blair-pede-desculpas-pela-invasao-do-iraque/): o ex-primeiro-ministro britânico sobre a guerra
 
 ## Venezuela
 

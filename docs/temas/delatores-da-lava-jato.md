@@ -58,7 +58,7 @@ Youssef fez duas delações. A primeira foi no caso Banestado, homologada por Mo
 ## Venina Velosa (ex-gerente)
 
 - [Contratos do ex-marido sem licitação – Facebook](https://www.facebook.com/pig.golpista/photos/a.1555091501368900.1073741840.1517396201805097/1581004568777593/?type=3&theater): os contratos ligados ao ex-marido de Venina Velosa, segundo o post
-- ["A heroína do Fantástico e a Venina do LinkedIn" – Brasil 247](http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm): a ex-gerente que o Fantástico tratou como heroína · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/midiatech/164442/%E2%80%9CA-hero%C3%ADna-do-Fant%C3%A1stico-e-a-Venina-do-Linkedin%E2%80%9D.htm)
+- ["A heroína do Fantástico e a Venina do LinkedIn" – Brasil 247, 22/12/2014](https://www.brasil247.com/midia/a-heroina-do-fantastico-e-a-venina-do-linkedin/): a ex-gerente que o Fantástico tratou como heroína
 - [Venina Velosa é condenada a pagar R$ 40 mil por processar Petrobras – Conjur, 15/09/2016](https://www.conjur.com.br/2016-set-15/venina-velosa-condenada-pagar-40-mil-processar-petrobras): a "heroína" perdeu a ação contra a estatal
 
 ## Paulo Roberto Costa (PRC, ex-diretor)
@@ -75,7 +75,7 @@ Youssef fez duas delações. A primeira foi no caso Banestado, homologada por Mo
 
 ## Nestor Cerveró (ex-diretor)
 
-- [Moro condenou Cerveró sem provas – Brasil 247, 27/05/2015](http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm): a crítica de O Cafezinho à sentença · *fora do ar em 13/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.brasil247.com/pt/247/midiatech/182651/Cafezinho-Moro-condenou-Cerver%C3%B3-sem-provas.htm)
+- [Moro condenou Cerveró sem provas – Brasil 247, 27/05/2015](https://www.brasil247.com/midia/cafezinho-moro-condenou-cervero-sem-provas/): a crítica de O Cafezinho à sentença
 - [Cerveró x Moro: "investigação feita a partir de uma denúncia de revista" – Facebook, 07/05/2015](https://www.facebook.com/mauriciopina.pina.5/videos/817467408335366/): o ex-diretor questiona a base da acusação diante do juiz
 - [Cerveró relata esquema; quando chega ao nome de Temer, Moro interrompe – Facebook](https://www.facebook.com/watch/?ref=saved&v=354625971574417): o áudio em que o juiz corta o depoimento
 - [Cerveró cita FHC e a Polícia Federal ignora – Facebook](https://www.facebook.com/watch/?ref=saved&v=1304711522890736): a menção a FHC que não foi investigada, segundo o vídeo

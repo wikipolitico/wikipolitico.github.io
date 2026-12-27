@@ -88,6 +88,7 @@ hooks:
   - hooks/esconder_data_migracao.py
   - hooks/busca_sem_acento.py
   - hooks/previa_do_link.py
+  - hooks/respostas_com_link.py
 
 markdown_extensions:
   - admonition

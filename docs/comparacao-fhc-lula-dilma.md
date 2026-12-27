@@ -200,7 +200,7 @@ FONTES:
 
 26 - Banco Mundial
 
-Atualização - 12/2/2017 - Golpistas receberam um país com números equilibrados: https://jornalggn.com.br/noticia/dados-do-banco-central-confirmam-que-temer-recebe-pais-equilibrado-economicamente/
+Atualização - 12/2/2017 - Golpistas receberam um país com números equilibrados: [GGN, 22/05/2016](https://jornalggn.com.br/noticia/dados-do-banco-central-confirmam-que-temer-recebe-pais-equilibrado-economicamente/) · *fora do ar em 27/12/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://jornalggn.com.br/noticia/dados-do-banco-central-confirmam-que-temer-recebe-pais-equilibrado-economicamente/)
 
 ***
 
