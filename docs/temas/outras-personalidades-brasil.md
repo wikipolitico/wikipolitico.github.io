@@ -71,7 +71,7 @@
 
 - [Jornalista divulga vídeo com ameaças de Eduardo Bolsonaro que baseou denúncia de Raquel Dodge – Revista Fórum, 15/04/2018](https://revistaforum.com.br/mulher/jornalista-divulga-video-com-ameacas-de-eduardo-bolsonaro-que-baseou-denuncia-de-raquel-dodge/): Eduardo disse que ia "acabar com a vida" dela
 - [Jornalista divulga vídeo com ameaças de Eduardo Bolsonaro – MTST, 16/04/2018](https://mtst.org/noticias/jornalista-divulga-video-com-ameacas-de-eduardo-bolsonaro-que-baseou-denuncia-de-raquel-dodge/): a mesma reportagem
-- [Supremo notifica Eduardo Bolsonaro a responder denúncia de ameaça a jornalista – Congresso em Foco](https://congressoemfoco.uol.com.br/justica/supremo-notifica-eduardo-bolsonaro-a-responder-denuncia-de-ameaca-a-jornalista/): a denúncia da PGR · *fora do ar em 10/10/2026, o endereço antigo do site não existe mais* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://congressoemfoco.uol.com.br/justica/supremo-notifica-eduardo-bolsonaro-a-responder-denuncia-de-ameaca-a-jornalista/)
+- [Supremo notifica Eduardo Bolsonaro a responder denúncia de ameaça a jornalista – Congresso em Foco, 02/11/2018](https://www.congressoemfoco.com.br/noticia/33043/supremo-notifica-eduardo-bolsonaro-a-responder-denuncia-de-ameaca-a-jornalista): a denúncia da PGR
 - [Patrícia Lélis explica como namorou um Bolsonaro e sobreviveu para contar sua história – Nathalí Macedo, DCM, 14/04/2018](https://www.diariodocentrodomundo.com.br/patricia-lelis-explica-como-namorou-um-bolsonaro-e-sobreviveu-para-contar-sua-historia-por-nathali-macedo/): o relato da jornalista
 
 #### Prisão nos EUA (2020)

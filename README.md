@@ -25,5 +25,11 @@ Acervo para enfrentar, com fatos, as narrativas fabricadas pela grande mídia co
 
 - Links fora do ar continuam no lugar deles, marcados logo depois com o aviso *fora do ar em DD/MM/AAAA* e um atalho para buscar a cópia no Internet Archive. Não há lista separada: o aviso na página é o único registro. Depois de marcar ou recuperar um link, rode `manutencao/gerar_links_fora_do_ar.py`, que regrava o `.lycheeignore`.
 - [manutencao/links-redirecionando.md](manutencao/links-redirecionando.md): links que redirecionam para outra página e precisam de revisão.
-- Toda segunda-feira o workflow "Verificar links" confere os links do site. O resultado aparece no resumo da execução, na aba Actions. Os links já conhecidos como fora do ar ficam listados em `.lycheeignore`, para o relatório mostrar só os que quebraram depois.
+- Toda segunda-feira o workflow "Verificar links" confere os links do site e testa de novo os que deram erro, com `manutencao/conferir_links_quebrados.py`. Quando um link continua quebrado por uma semana, ou sem resposta por três, o workflow falha e o GitHub avisa por e-mail a conta dona do repositório. A lista do que resolver fica no resumo da execução, na aba Actions. Os links já marcados como fora do ar estão em `.lycheeignore` e não são conferidos de novo.
 - As visitas são medidas pelo [GoatCounter](https://wikipolitico.goatcounter.com), que não usa cookies nem guarda dados pessoais. O código da conta fica em `mkdocs.yml` (`extra.analytics.property`), e o script, em `overrides/partials/integrations/analytics/custom.html`.
+
+## Licença
+
+- **Textos:** [Creative Commons Atribuição-CompartilhaIgual 4.0](LICENSE) (CC BY-SA 4.0). Qualquer pessoa pode copiar, adaptar e publicar, inclusive com fim comercial, desde que cite o Wiki Político, com o link da página, e mantenha a mesma licença.
+- **Código** (`hooks/`, `overrides/`, `manutencao/`, `.github/`, `mkdocs.yml` e `docs/stylesheets/`): [MIT](LICENSE-CODIGO).
+- **Não entram na licença**, porque são de outros autores: os documentos de `docs/documentos/`, os trechos citados de reportagens, livros e vídeos e a fonte Roboto, que tem [licença própria](hooks/fontes/OFL.txt).

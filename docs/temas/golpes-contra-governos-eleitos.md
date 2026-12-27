@@ -112,7 +112,7 @@ A pauta-bomba de Eduardo Cunha, a cobertura negativa dos jornais e a confiança 
 ### Eduardo Cunha, o autor do processo
 
 - [Eduardo Cunha é eleito presidente da Câmara e impõe derrota ao PT – Estadão, 01/02/2015](http://politica.estadao.com.br/noticias/geral,eduardo-cunha-e-eleito-presidente-da-camara-e-impoe-derrota-ao-pt,1628050): Cunha chegou ao comando da Câmara derrotando o candidato do governo
-- [Deputados votam mais de 85% das vezes de acordo com recomendação do PMDB – Congresso em Foco](http://m.congressoemfoco.uol.com.br/noticias/deputados-votam-mais-de-85-das-vezes-de-acordo-com-recomendacao-do-pmdb/): o peso do PMDB de Cunha nas votações da Câmara
+- [Deputados votam mais de 85% das vezes de acordo com recomendação do PMDB – Congresso em Foco, 30/09/2015](https://www.congressoemfoco.com.br/noticia/105549/deputados-votam-mais-de-85-das-vezes-de-acordo-com-recomendacao-do-pmdb): o peso do PMDB de Cunha nas votações da Câmara
 - [A tropa de choque de Eduardo Cunha – Facebook de Enio Verri](https://www.facebook.com/enioverri/videos/727328550730557/): os deputados que defendiam Cunha, segundo o vídeo do deputado petista
 - [Feliciano combina com Bolsonaro como ajudar Eduardo Cunha – Facebook](https://www.facebook.com/VerdadeSemManipulacao/videos/479313152193503/): Marco Feliciano e Jair Bolsonaro combinando a defesa de Cunha, segundo o vídeo
 - [Cunha mantinha patrimônio oculto de R$ 61 milhões, afirma Procuradoria – Estadão](http://politica.estadao.com.br/noticias/geral,cunha-tem-contas-nao-declaradas-no-exterior-desde-a-decada-de-90--diz-pgr,1781016): a PGR apontou contas não declaradas no exterior desde os anos 1990

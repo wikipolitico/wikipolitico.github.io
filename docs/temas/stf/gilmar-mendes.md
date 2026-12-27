@@ -60,7 +60,7 @@ Links da wiki antiga, de 2009 a 2016. Várias acusações vêm só de blogs, e o
 - [Gilmar Mendes ganha contrato de R$ 280 mil sem licitação de prefeito de Paulínia – O Cafezinho, 30/04/2016](http://www.ocafezinho.com/2016/04/30/gilmar-mendes-ganha-contrato-de-r-280-mil-sem-licitacao-de-prefeito-de-paulinia/#sthash.WORZkPXR.dpbs): o contrato sem licitação, segundo o blog
 - [Instituto de Gilmar Mendes recebe milhões de Goiás – Portal Metrópole, 09/2015](http://portalmetropole.com/2015/09/instituto-de-gilmar-mendes-recebe-milhoes-de-goias.html): os contratos do instituto do ministro com o governo de Goiás, segundo o site · *fora do ar em 27/09/2026, 404* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://portalmetropole.com/2015/09/instituto-de-gilmar-mendes-recebe-milhoes-de-goias.html)
 - [CNJ vai investigar contrato milionário do TJ-BA – JB, 05/02/2014](http://m.jb.com.br/pais/noticias/2014/02/05/cnj-vai-investigar-contrato-milionario-do-tj-ba/): o contrato do tribunal baiano investigado pelo CNJ
-- [Farra das passagens chega a Gilmar Mendes – Congresso em Foco, 16/04/2009](http://m.congressoemfoco.uol.com.br/noticias/farra-das-passagens-chega-a-gilmar-mendes/): o uso de passagens aéreas pelo ministro, segundo o Congresso em Foco
+- [Farra das passagens chega a Gilmar Mendes – Congresso em Foco, 16/04/2009](https://www.congressoemfoco.com.br/noticia/89857/farra-das-passagens-chega-a-gilmar-mendes): o uso de passagens aéreas pelo ministro, segundo o Congresso em Foco
 
 ### Outras críticas
 

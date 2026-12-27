@@ -1,5 +1,8 @@
 name: Verificar links
 
+# Falha quando há algo para resolver, e aí o GitHub manda e-mail à conta dona do
+# repositório. A lista do que resolver fica no resumo da execução.
+
 on:
   schedule:
     - cron: "0 9 * * 1"
@@ -7,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  actions: read # para baixar o resultado da verificação anterior
 
 jobs:
   lychee:
@@ -19,12 +23,7 @@ jobs:
       - name: Conferir o .lycheeignore dos links fora do ar
         run: python3 manutencao/gerar_links_fora_do_ar.py --conferir
 
-      # perfis de rede que o lychee não alcança, cada um pelo método que
-      # funciona nele; não derruba o job, serve de relatório
-      - name: Conferir perfis de rede social
-        run: python3 manutencao/conferir_redes.py --quieto
-        continue-on-error: true
-
+      # só acusa os suspeitos; quem decide o que quebrou é o passo "Conferir de novo"
       - uses: lycheeverse/lychee-action@v2
         with:
           # redes sociais exigem login e sempre aparecem como falha
@@ -39,4 +38,28 @@ jobs:
             --exclude "instagram\.com"
             "docs/**/*.md"
           fail: false
-          jobSummary: true
+          jobSummary: false
+
+      # diz desde quando cada link está quebrado
+      - name: Buscar o resultado da verificação anterior
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          execucao=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=links-quebrados&per_page=1" --jq '.artifacts[0].workflow_run.id')
+          gh run download "$execucao" --repo "$GITHUB_REPOSITORY" --name links-quebrados || echo "sem resultado anterior"
+
+      - name: Conferir de novo os links acusados
+        run: python3 manutencao/conferir_links_quebrados.py lychee/out.md links-quebrados.json
+
+      - name: Guardar o resultado para a próxima verificação
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: links-quebrados
+          path: links-quebrados.json
+
+      # perfis de rede que o lychee não alcança, cada um pelo método que funciona
+      # nele; só falha com queda comprovada
+      - name: Conferir perfis de rede social
+        if: always()
+        run: python3 manutencao/conferir_redes.py --quieto

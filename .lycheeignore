@@ -6,7 +6,7 @@ web\.archive\.org
 ^http://agencia\.fapesp\.br/reino_unido_vai_usar_ar_liquido_para_estocar_energia/19210/$
 ^http://amarcbrasil\.org/documentario\-mostra\-que\-radio\-comunitaria\-nao\-derruba\-aviao/$
 ^http://amazonia\.org\.br/2015/02/preso\-o\-maior\-desmatador\-da\-amazonia\-de\-todos\-os\-tempos/$
-^http://analisedanoticia\.blogspot\.com$
+^http://analisedanoticia\.blogspot\.com/?$
 ^http://arnaldogodoy\.com\.br/casos\-de\-corrupcao\-no\-governo\-fhc/$
 ^http://bancariospnr\.org\.br/dono\-de\-instituto\-de\-pesquisa\-que\-reprova\-dilma\-roussef\-esta\-na\-lava\-jato/$
 ^http://bhaz\.com\.br/2015/10/08/dilma\-esta\-certa\-quando\-diz\-sobre\-tecnologia\-para\-estocar\-vento/$
@@ -14,7 +14,9 @@ web\.archive\.org
 ^http://blogmais\.org/2015/11/12/10\-motivos\-para\-nao\-votar\-em\-jair\-bolsonaro\-nem\-para\-sindico/$
 ^http://bolsonazi\.tumblr\.com/\?og=1$
 ^http://br29\.com\.br/lider\-do\-movimento\-brasil\-livre\-usa\-varios\-nomes\-e\-tem\-27\-processos\-na\-justica/\#$
+^http://br\.blastingnews\.com/brasil/2016/06/homem\-que\-poderia\-esclarecer\-acidente\-de\-eduardo\-campos\-e\-encontrado\-morto\-00979913\.html$
 ^http://caixadoistucanodefurnas\.blogspot\.com\.br/\?m=1$
+^http://cardosinho\.blog\.br/politica/capital\-da\-filha\-de\-serra\-cresceu\-50\-mil\-vezes\-em\-42\-dias/$
 ^http://cartamaior\.com\.br/\?%2FColuna%2FNao\-existia\-combate\-a\-corrupcao\-politica\-antes\-do\-governo\-Lula%2F30955$
 ^http://cartamaior\.com\.br/\?%2FEditoria%2FEconomia%2FA\-armadilha\-do\-superavit\-primario%2F7%2F34854$
 ^http://cartamaior\.com\.br/\?%2FEditoria%2FMidia%2FNao\-havera\-mea\-culpa\-da\-velha\-midia\-brasileira\-frente\-a\-crise\-atual\-%2F12%2F34803$
@@ -88,6 +90,9 @@ web\.archive\.org
 ^http://www\.blogdefranciscocastro\.com\.br/2015/10/especialista\-afirma\-que\-onde\-existem\.html$
 ^http://www\.blogdogarotinho\.com\.br/lartigo\.aspx\?id=18350$
 ^http://www\.brasil247\.com/pt/247/esporte/182955/EUA\-desenham\-caminho\-da\-propina\-que\-atinge\-a\-Globo\.htm$
+^http://www\.brasil\.gov\.br/governo/2013/11/congresso\-estabelece\-fim\-do\-voto\-secreto\-para\-cassacoes$
+^http://www\.brasil\.gov\.br/governo/2015/03/confira\-os\-pontos\-abordados\-pelo\-pacote\-anticorrupcao$
+^http://www\.brasil\.gov\.br/governo/2015/03/novo\-codigo\-de\-processo\-civil\-deve\-acelerar\-processos$
 ^http://www\.camara\.gov\.br/cota\-parlamentar/cota\-sumarizado\?nuDeputadoId=731\&mesAnoConsulta=12\-2014$
 ^http://www\.cartacapital\.com\.br/blogs/midiatico/istoe\-e\-condenada\-a\-indenizar\-pimentel\-por\-calunia\-269\.html$
 ^http://www\.cartacapital\.com\.br/blogs/parlatorio/a\-lista\-de\-deputados\-que\-aprovou\-a\-doacao\-empresarial\-de\-campanha\-351\.html$
@@ -97,6 +102,12 @@ web\.archive\.org
 ^http://www\.contextolivre\.com\.br/2015/03/ratinho\-hsbc\-dizia\-que\-dilma\-teria\-que\.html$
 ^http://www\.conversaafiada\.com\.br/politica/2015/07/22/burburinho\-sabe\-quem\-pos\-tarja\-preta\-no\-cerra/$
 ^http://www\.conversaafiada\.com\.br/politica/obama\-esta\-na\-lava\-jato$
+^http://www\.diarioliberdade\.org/america\-latina/laboral\-economia/53683\-empresas\-escondem\-toneladas\-de\-alimentos\-da\-popula%C3%A7%C3%A3o\-para\-boicotar\-o\-governo\-na\-venezuela\.html$
+^http://www\.diarioliberdade\.org/america\-latina/repressom\-e\-direitos\-humanos/18802\-onu\-em\-10\-anos\-venezuela\-reduziu\-pobreza\-em\-50\.html$
+^http://www\.dpf\.gov\.br/agencia/estatisticas$
+^http://www\.ebc\.com\.br/cidadania/2014/08/em\-audio\-de\-1998\-raul\-seixas\-relata\-tortura\-sofrida\-durante\-a\-ditadura\-militar$
+^http://www\.ebc\.com\.br/noticias/brasil/2013/06/entenda\-o\-que\-e\-a\-pec\-37$
+^http://www\.ebc\.com\.br/noticias/politica/2014/11/entenda\-o\-que\-e\-o\-pl\-3614\-que\-muda\-a\-meta\-do\-superavit\-primario$
 ^http://www\.educacao\.cc/financeira/principais\-impostos\-federais\-estaduais\-e\-municipais/$
 ^http://www\.fpabramo\.org\.br/fpadefato/\?p=210$
 ^http://www\.institutolula\.org/lula\-pede\-o\-fim\-do\-embargo\-a\-cuba/$
@@ -163,9 +174,11 @@ web\.archive\.org
 ^https://brasildebate\.com\.br/$
 ^https://canaltech\.com\.br/internet/internet\-aposta\-em\-teoria\-da\-conspiracao\-na\-morte\-de\-teori\-zavascki\-87638/$
 ^https://clicparana\.com/noticia/449/urgente\-pf\-apura\-que\-aviao\-em\-que\-ministro\-teori\-zavascki\-embarcou\-era\-seguido\-ha\-16\-dias$
-^https://congressoemfoco\.uol\.com\.br/justica/supremo\-notifica\-eduardo\-bolsonaro\-a\-responder\-denuncia\-de\-ameaca\-a\-jornalista/$
 ^https://contraogolpefascista\.wordpress\.com/2016/07/10/a\-casa\-caiu\-documentos\-comprovam\-crime\-eleitoral\-de\-bolsonaro\-em\-2010/$
 ^https://folhadiferenciada\.blogspot\.com/2014/11/bomba\-fhc\-vendeu\-petrobras\-para\-seu\.html$
+^https://hondurasgate\.ch/$
+^https://hondurasgate\.ch/fact\-checking$
+^https://hondurasgate\.ch/investigaciones/audio\-recordings\-reveal\-israel\-paid\-for\-joh\-release\-trump\-helping\-return\-to\-power$
 ^https://institutolula\.org/mitossobrelula/$
 ^https://jornalggn\.com\.br/artigos/uma\-contribuicao\-ao\-xadrez\-da\-maconaria\-no\-brasil\-parte\-3\-por\-luiz\-claudio\-de\-assis\-pereira/$
 ^https://jornalggn\.com\.br/gestao\-publica/bolsonaro\-suspende\-bombeamento\-da\-transposicao\-do\-rio\-sao\-francisco\-a\-paraiba/$
@@ -173,6 +186,7 @@ web\.archive\.org
 ^https://jornalggn\.com\.br/noticia/obras\-de\-dilmas\-isso\-que\-voce\-nao\-vai\-ver\-na\-grande\-midia/$
 ^https://jovempan\.com\.br/programas/ao\-explicar\-r\-200\-mil\-da\-jbs\-bolsonaro\-admite\-que\-pp\-recebeu\-propina\-qual\-partido\-nao\-recebe\.html$
 ^https://katyta\.blog\.br/brasil/bbc\-mostrou\-que\-cunha\-barrou\-todos\-os\-projetos\-de\-dilma\-para\-impedir\-seu\-governo/$
+^https://liga\.tv\.br/$
 ^https://limpinhoecheiroso\.com/2012/07/27/defesa\-de\-jose\-dirceu\-entregue\-ao\-stf\-desmonta\-acusacoes/$
 ^https://limpinhoecheiroso\.com/2014/03/16/recordar\-e\-viver\-a\-promiscuidade\-de\-tuma\-jr\-o\-assassino\-de\-reputacao/$
 ^https://limpinhoecheiroso\.com/2014/04/07/psdb\-contrata\-9\-mil\-militantes\-virtuais\-para\-elogiar\-aecio\-e\-detonar\-dilma/$
@@ -189,6 +203,7 @@ web\.archive\.org
 ^https://noticias\.band\.uol\.com\.br/brasilurgente/videos/15896264/teori\-zavascki\-nega\-a\-prisao\-de\-renan\-juca\-e\-sarney$
 ^https://noticias\.band\.uol\.com\.br/jornaldaband/videos/15566749/traficante\-preso\-com\-2\-toneladas\-de\-cocaina\-e\-solto$
 ^https://outraspalavras\.net/ojoioeotrigo/2017/10/presidente\-do\-psdb\-usou\-o\-cargo\-para\-tratar\-de\-atividade\-como\-investidor\-da\-coca/$
+^https://potiguarnoticias\.com\.br/noticias/41892/lava\-jato\-tentou\-barrar\-entrevista\-de\-lula\-e\-nao\-eleger\-haddad$
 ^https://pt\.org\.br/paulo\-pimenta\-denuncia\-esquema\-montado\-para\-julgar\-lula/$
 ^https://pt\.paradigmatrix\.com/pt/2015/06/28/10\-operacoes\-de\-falsa\-bandeira\-que\-moldaram\-o\-nosso\-mundo/$
 ^https://ptnacamara\.org\.br/portal/2014/05/29/ex\-ministro\-de\-minas\-e\-energia\-de\-fhc\-se\-recusa\-a\-comparecer\-a\-cpi\-da\-petrobras/$
@@ -269,6 +284,7 @@ web\.archive\.org
 ^https://www\.youtube\.com/watch\?list=PLwq8HpsziXq6QmpDqPJ2MBNw29k3gpm6B\&v=85VHFS7mWqs$
 ^https://www\.youtube\.com/watch\?v=0RPt4vEvhpI$
 ^https://www\.youtube\.com/watch\?v=2OwJD\-LIvzI$
+^https://www\.youtube\.com/watch\?v=2OwJD\-LIvzI\&list=PLw7bwcrlLw6K\-I6BZVVE9ba_BYM1PfN3P\&index=27$
 ^https://www\.youtube\.com/watch\?v=2dLXbo1XXJM$
 ^https://www\.youtube\.com/watch\?v=38QQ1AZ\-wZc\&feature=push\-u\-sub\&attr_tag=41blP5qEPhs\-6$
 ^https://www\.youtube\.com/watch\?v=3__OPh3_7Xg$

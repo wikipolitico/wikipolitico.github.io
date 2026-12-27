@@ -31,7 +31,7 @@ Mortes de presidentes, candidatos, juízes, policiais e jornalistas em que a ver
 ### Eduardo Campos (candidato a presidente em 2014) - 13/08/2014
 
 - [A pergunta de Stanley Burburinho a um jornalista investigativo russo – Facebook](https://www.facebook.com/permalink.php?story_fbid=471989302962356&id=223843157776973): a suspeita, segundo o post
-- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto – Blasting News, 06/2016](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html): o empresário ligado ao avião
+- [Homem que poderia esclarecer acidente de Eduardo Campos é encontrado morto – Blasting News, 06/2016](http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html): o empresário ligado ao avião · *fora do ar em 27/12/2026, o site suspendeu as edições internacionais* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://br.blastingnews.com/brasil/2016/06/homem-que-poderia-esclarecer-acidente-de-eduardo-campos-e-encontrado-morto-00979913.html)
 
 Outras mortes relacionadas:
 

@@ -1,0 +1,20 @@
+{#-
+  No celular, os grupos de "Temas" da página inicial começam fechados, cada um
+  com o número de páginas; abertos, eles somam mais de sete telas. No computador
+  nada muda. O link de um grupo, como #lawfare, chega com ele aberto. Fica logo
+  depois do texto, para rodar antes de a página aparecer.
+-#}
+<script>
+  if (matchMedia("(max-width: 44.984375em)").matches)
+    for (const titulo of document.querySelectorAll("#temas ~ h3")) {
+      const grupo = document.createElement("details")
+      const resumo = document.createElement("summary")
+      grupo.className = "wp-grupo"
+      titulo.before(grupo)
+      resumo.append(titulo)
+      grupo.append(resumo)
+      while (grupo.nextElementSibling && !/^H[23]$/.test(grupo.nextElementSibling.tagName))
+        grupo.append(grupo.nextElementSibling)
+      resumo.append(grupo.querySelectorAll("li").length + " páginas")
+    }
+</script>

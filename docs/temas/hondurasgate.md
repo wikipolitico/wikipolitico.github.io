@@ -1,6 +1,6 @@
 # Hondurasgate
 
-Série de áudios vazados que expõem uma suposta articulação entre políticos de direita das Américas, com participação de Estados Unidos e Israel, para desestabilizar governos progressistas da América Latina e devolver o ex-presidente hondurenho Juan Orlando Hernández ao poder ([El País](https://english.elpais.com/international/2026-05-07/hondurasgate-the-alleged-us-and-israeli-interference-plot-to-destabilize-mexico-and-other-progressive-governments.html)). O caso veio a público em abril de 2026, publicado pelo portal [hondurasgate.ch](https://hondurasgate.ch/) e pelo [Diario Red](https://diario-red.com/), veículo espanhol fundado por Pablo Iglesias.
+Série de áudios vazados que expõem uma suposta articulação entre políticos de direita das Américas, com participação de Estados Unidos e Israel, para desestabilizar governos progressistas da América Latina e devolver o ex-presidente hondurenho Juan Orlando Hernández ao poder ([El País](https://english.elpais.com/international/2026-05-07/hondurasgate-the-alleged-us-and-israeli-interference-plot-to-destabilize-mexico-and-other-progressive-governments.html)). O caso veio a público em abril de 2026, publicado pelo [Diario Red](https://diario-red.com/), veículo espanhol fundado por Pablo Iglesias, e pelo portal [hondurasgate.ch](https://hondurasgate.ch/) · *site fora do ar em 27/12/2026, sem resposta do servidor* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://hondurasgate.ch/)
 
 Os áudios teriam sido [gravados entre janeiro e abril de 2026 em aplicativos como WhatsApp, Signal e Telegram](https://www.brasil247.com/america-latina/hondurasgate-audios-expoem-articulacao-entre-eua-israel-e-aliados-contra-governos-progressistas-na-america-latina/). Entre os interlocutores estariam Hernández, o atual presidente hondurenho Nasry Asfura e outras figuras do conservador Partido Nacional de Honduras.
 
@@ -28,7 +28,7 @@ Segundo o [American Prospect](https://prospect.org/2026/08/05/latin-america-hond
 
 - [Criar uma "célula de jornalismo digital" nos EUA para fabricar dossiês contra os governos de Claudia Sheinbaum (México) e Gustavo Petro (Colômbia)](https://www.rtvcnoticias.com/justicia/investigacion/hondurasgate-audios-revelan-presunta-red-de-injerencia-politica-para-atacar), sem rastreabilidade até Honduras.
 - Hernández afirma nos áudios que o presidente argentino Javier Milei teria contribuído com [US$ 350 mil para a operação](https://prospect.org/2026/08/05/latin-america-hondurasgate-trump-bringing-back-imperialism/), destinada a "extirpar o câncer da esquerda" na região.
-- Hernández também diz que o primeiro-ministro israelense Benjamin Netanyahu [foi peça-chave para seu indulto por Trump](https://hondurasgate.ch/investigaciones/audio-recordings-reveal-israel-paid-for-joh-release-trump-helping-return-to-power).
+- Hernández também diz que o primeiro-ministro israelense Benjamin Netanyahu foi peça-chave para seu indulto por [Trump](donald-trump.md) ([El País, 07/05/2026](https://english.elpais.com/international/2026-05-07/hondurasgate-the-alleged-us-and-israeli-interference-plot-to-destabilize-mexico-and-other-progressive-governments.html); [hondurasgate.ch](https://hondurasgate.ch/investigaciones/audio-recordings-reveal-israel-paid-for-joh-release-trump-helping-return-to-power) · *fora do ar em 27/12/2026, sem resposta do servidor* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://hondurasgate.ch/investigaciones/audio-recordings-reveal-israel-paid-for-joh-release-trump-helping-return-to-power))
 
 ## Relação com o Brasil
 
@@ -45,7 +45,7 @@ Os áudios não citam o Brasil como alvo — os dossiês planejados miravam Méx
 
 ## Autenticidade em disputa
 
-- O portal hondurasgate.ch afirma ter submetido os 37 áudios ao software Phonexia Voice Inspector, da empresa tcheca Phonexia, que teria indicado vozes humanas, não geradas por IA — a metodologia está na [página de checagem](https://hondurasgate.ch/fact-checking) do portal.
+- O portal hondurasgate.ch afirma ter submetido os 37 áudios ao software Phonexia Voice Inspector, da empresa tcheca Phonexia, que teria indicado vozes humanas, não geradas por IA ([DW, 12/05/2026](https://www.dw.com/es/hondurasgate-qu%C3%A9-se-sabe-y-qu%C3%A9-no-de-los-audios-filtrados/a-77138562)); a metodologia estava na [página de checagem](https://hondurasgate.ch/fact-checking) do portal · *fora do ar em 27/12/2026, sem resposta do servidor* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://hondurasgate.ch/fact-checking)
 - O grupo de pesquisa Earshot [analisou três das gravações](https://www.dropsitenews.com/p/hondurasgate-leaked-audio-files-juan-orlando-hernandez-likely-authentic) e as considerou autênticas "com grau moderado de confiança", provavelmente não artificiais.
 - A [DW ressalva](https://www.dw.com/es/hondurasgate-qu%C3%A9-se-sabe-y-qu%C3%A9-no-de-los-audios-filtrados/a-77138562) que, até o momento, nenhuma instituição internacional ou perícia independente confirmou a autenticidade dos áudios. Muitas perguntas permanecem abertas.
 

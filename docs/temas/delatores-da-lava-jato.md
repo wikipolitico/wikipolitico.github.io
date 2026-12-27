@@ -93,7 +93,7 @@ Youssef fez duas delações. A primeira foi no caso Banestado, homologada por Mo
 
 ## Eduardo Musa (ex-gerente)
 
-- [Propinas na Petrobras remontam à década de 1970, diz ex-gerente – Congresso em Foco, 24/10/2015](https://congressoemfoco.uol.com.br/especial/noticias/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente/): Eduardo Musa relatou ter ouvido que Eduardo Cunha dava a "palavra final" na diretoria Internacional, do PMDB
+- [Propinas na Petrobras remontam à década de 1970, diz ex-gerente – Congresso em Foco, 24/10/2015](https://www.congressoemfoco.com.br/noticia/43377/propinas-na-petrobras-comecaram-em-1978-diz-ex-gerente): Eduardo Musa relatou ter ouvido que Eduardo Cunha dava a "palavra final" na diretoria Internacional, do PMDB
 - [Ex-gerente diz que propinas na Petrobras remontam a 1978 – Estadão, 24/10/2015](http://politica.estadao.com.br/blogs/fausto-macedo/ex-gerente-diz-que-propinas-na-petrobras-remontam-a-1978/): o mesmo depoimento de Musa, no Estadão
 
 ## João Vaccari Neto (ex-tesoureiro do PT)

@@ -186,7 +186,7 @@ O BRASIL REAL - DE 2002 A 2013
 
 FONTES:
 
-47/48 - http://www.dpf.gov.br/agencia/estatisticas
+47/48 - http://www.dpf.gov.br/agencia/estatisticas · *fora do ar em 27/12/2026, sem resposta do servidor* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/http://www.dpf.gov.br/agencia/estatisticas)
 
 39/40 - http://www.washingtonpost.com
 

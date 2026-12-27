@@ -17,6 +17,7 @@ Uso:
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCS = RAIZ / "docs"
@@ -42,7 +43,9 @@ def coletar():
 
 def montar_ignore(marcados):
     linhas = ["web\\.archive\\.org"]
-    linhas += sorted({f"^{re.escape(url)}$" for url, _ in marcados})
+    # endereço sem caminho: o lychee põe a barra no fim antes de comparar
+    linhas += sorted({f"^{re.escape(url)}{'' if urlsplit(url).path else '/?'}$"
+                      for url, _ in marcados})
     return "\n".join(linhas) + "\n"
 
 

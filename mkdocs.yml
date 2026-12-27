@@ -4,7 +4,10 @@ site_description: "Não é opinião. É o documento. Fatos com fonte contra as n
 repo_url: https://github.com/wikipolitico/wikipolitico.github.io
 repo_name: wikipolitico/wikipolitico.github.io
 edit_uri: edit/main/docs/
-copyright: "Contatos: contato.wikipolitico@gmail.com"
+copyright: >-
+  Contatos: contato.wikipolitico@gmail.com<br>
+  Pode copiar, adaptar e espalhar, citando o Wiki Político:
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">licença CC BY-SA 4.0</a>
 
 extra:
   analytics:

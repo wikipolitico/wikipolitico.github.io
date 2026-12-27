@@ -97,7 +97,7 @@ O relator foi Joaquim Barbosa, e os votos de cada ministro estão nas páginas d
 - [Verdades e mentiras sobre o mensalão: por um julgamento justo – YouTube](https://www.youtube.com/watch?v=lHUw9CWXZX0&index=10&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P): vídeo que pede um julgamento justo · *fora do ar em 13/09/2026, vídeo indisponível (404)* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://www.youtube.com/watch?v=lHUw9CWXZX0&index=10&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P)
 - [Mensalão, suprema mentira – YouTube, 11/11/2012](https://www.youtube.com/watch?v=n0G3rQYCHMo&index=11&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P): vídeo que contesta a acusação
 - [A verdade da AP 470, doa a quem doer – YouTube, 22/09/2012](https://www.youtube.com/watch?v=V8a9Bo20ios&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=14): vídeo que contesta o julgamento
-- [Miruna: "Meu pai foi preso porque era preciso criminalizar a esquerda" – DCM na TVT, programa 27 (YouTube)](https://www.youtube.com/watch?v=2OwJD-LIvzI&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=27): a filha de José Genoino sobre a prisão do pai
+- [Miruna: "Meu pai foi preso porque era preciso criminalizar a esquerda" – DCM na TVT, programa 27 (YouTube)](https://www.youtube.com/watch?v=2OwJD-LIvzI&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=27): a filha de José Genoino sobre a prisão do pai · *fora do ar em 27/12/2026, vídeo privado* · [buscar cópia no Internet Archive](https://web.archive.org/web/*/https://www.youtube.com/watch?v=2OwJD-LIvzI&list=PLw7bwcrlLw6K-I6BZVVE9ba_BYM1PfN3P&index=27)
 
 ## Mais sobre José Dirceu, Genoíno e Delúbio
 

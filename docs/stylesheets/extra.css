@@ -77,6 +77,52 @@ li:target .wp-resposta {
   fill: currentColor;
 }
 
+/* Grupos de "Temas" da página inicial, fechados no celular */
+.md-typeset .wp-grupo {
+  margin: 0;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0;
+}
+
+.md-typeset .wp-grupo,
+.md-typeset .wp-grupo:focus-within {
+  box-shadow: none;
+}
+
+.md-typeset .wp-grupo > summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.7rem 1.8rem 0.7rem 0;
+  font-size: 0.7rem;
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+  background: none;
+}
+
+.md-typeset .wp-grupo > summary::before {
+  content: none;
+}
+
+.md-typeset .wp-grupo > summary::after {
+  top: calc(50% - 0.5rem);
+}
+
+.md-typeset .wp-grupo h3 {
+  margin: 0;
+  color: var(--md-default-fg-color);
+}
+
+.wp-grupo .headerlink {
+  display: none;
+}
+
 /* Placar das eleições: barras de composição e números de destaque.
    Cores validadas pelo validate_palette.js (claro e escuro); o número vai
    escrito em cada barra, porque o amarelo tem pouco contraste com o fundo. */

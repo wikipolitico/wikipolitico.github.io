@@ -51,5 +51,5 @@ Site estático em **MkDocs Material** (`mkdocs.yml`), publicado no GitHub Pages 
 - `docs/` — conteúdo em Markdown (nav definido em `mkdocs.yml`)
 - `overrides/partials/` — templates que sobrescrevem o tema Material
 - `hooks/` — hooks Python do MkDocs (ex.: lista "Últimas atualizações" na home; prévia dos links, que usa a frase de cada página nas listas da home e do STF, da qual o WhatsApp mostra só os primeiros 80 caracteres; link e botões de cada resposta para debate)
-- `manutencao/` — scripts de manutenção (links fora do ar, redes sociais)
+- `manutencao/` — scripts de manutenção (links fora do ar, links quebrados, redes sociais)
 - Data de atualização das páginas: plugin `git-revision-date-localized`, exibida pela div `.md-footer-last-updated` em `overrides/partials/content.html`; o hook `esconder_data_migracao.py` omite a data em páginas nunca alteradas desde a migração (commit raiz de 13/09/2026)
