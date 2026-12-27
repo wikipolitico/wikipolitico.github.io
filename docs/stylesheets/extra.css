@@ -28,7 +28,7 @@
 /* Data de última atualização no rodapé (meu template) */
 .md-footer-last-updated {
   font-size: 0.75rem;
-  color: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
   padding: 0.5rem 0;
   text-align: center;
 }

@@ -63,6 +63,10 @@ theme:
 plugins:
   - search:
       lang: pt
+      # além do espaço e do hífen, separa da palavra as aspas, os parênteses e a
+      # pontuação; ficam o ponto, a vírgula e a barra que ligam números (22,9 e 25/10)
+      # e o apóstrofo no meio da palavra (B'Tselem)
+      separator: '[\s\-–—:;!?=\[\]()"“”‘«»…@#]+[''’]*|^[''’]+|[''’]+(?![a-zA-ZÀ-ú])|[.,/]+(?!\d)'
   - git-revision-date-localized:
       enable_creation_date: true
       type: date
@@ -83,6 +87,7 @@ hooks:
   - hooks/destaques.py
   - hooks/esconder_data_migracao.py
   - hooks/busca_sem_acento.py
+  - hooks/previa_do_link.py
 
 markdown_extensions:
   - admonition

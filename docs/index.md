@@ -21,7 +21,7 @@ No debate, mande o link da página, não um print: quem recebe pode conferir a f
 - **"Lula armou o 8 de janeiro."** Veja o [8 de janeiro](temas/8-de-janeiro.md): na mesma noite, Lula mandou prender todos, o comandante do Exército barrou a PM com tropas e blindados, e Bolsonaro acabou condenado pela trama golpista.
 - **"O PT é o partido da corrupção."** Veja [o que os governos do PT fizeram contra a corrupção](temas/combate-a-corrupcao.md): a CGU, o Portal da Transparência, a Ficha Limpa, a Lei de Acesso à Informação, a lei que pune a empresa corruptora e a lei da delação premiada. E os escândalos do governo Bolsonaro estão em [Corrupção no governo Bolsonaro](temas/corrupcao-no-governo-bolsonaro.md).
 - **"As urnas são fraudadas."** Veja [a mentira da fraude nas urnas](temas/fraude-nas-urnas.md): Bolsonaro admitiu que não tinha prova, os militares dele fiscalizaram a [eleição de 2022](temas/eleicoes-2022.md) e não acharam fraude, o PL foi multado em R$ 22,9 milhões por má-fé, e a Smartmatic, citada por Flávio, nunca fez urna para o Brasil.
-- **"Lula criou 37 impostos."** Veja [Os impostos do Lula 3](temas/impostos-do-lula-3.md): o número vem de uma lista da Exame em que 10 itens nunca valeram e outros são a reforma tributária e a volta dos impostos que Bolsonaro zerou na eleição. A maior parte do resto recai sobre fundos dos super-ricos, offshores, bancos, bets e multinacionais, e 10 milhões de pessoas deixaram de pagar Imposto de Renda em 2026.
+- **"Lula criou 37 impostos."** Veja [Os impostos do Lula 3](temas/impostos-do-lula-3.md): os 37 vêm de uma lista da Exame em que 10 itens nunca valeram e outros são a reforma tributária e a volta dos impostos que Bolsonaro zerou na eleição. A maior parte do resto recai sobre fundos dos super-ricos, offshores, bancos, bets e multinacionais, e 10 milhões de pessoas deixaram de pagar Imposto de Renda em 2026.
 - **"O governo Lula é pior."** Veja a [Comparação Bolsonaro x Lula 3](comparacao-bolsonaro-lula3.md): 85 indicadores oficiais, com o que melhorou e o que piorou.
 
 [Veja as 28 respostas, por assunto →](respostas-para-debate.md)
@@ -67,6 +67,7 @@ No debate, mande o link da página, não um print: quem recebe pode conferir a f
 - [Dilma Rousseff](temas/dilma-rousseff.md): presa e torturada na ditadura, a primeira presidenta, o impeachment, o "estocar vento" e as mentiras sobre ela
 - [Fernando Haddad](temas/fernando-haddad.md): do ProUni e do Enem à Fazenda, a absolvição no caso do caixa 2 e as acusações contra ele checadas uma a uma
 - [Jair Bolsonaro](temas/jair-bolsonaro.md): o capitão do plano das bombas nos quartéis, o voto em homenagem a Ustra, a condenação a 27 anos pela trama golpista e a prisão domiciliar
+- [Ciro Gomes](temas/ciro-gomes.md): o ex-tucano que voltou ao PSDB em 2025 e perdeu o Ceará para o PT em 2026
 - [Jones Manoel](temas/jones-manoel.md): a expulsão do PCB, a "histeria contra o golpe" em 2015 e 32 ataques a Lula e Haddad conferidos em documento, nenhum de pé
 - [O calote da dívida](temas/calote-da-divida.md): a esquerda antipetista promete parar de pagar a dívida, mas 96% dela é em reais e quase metade está com fundos de pensão e de investimento, e o Brasil já viu esse calote no confisco de Collor
 - [Partidos Políticos](temas/partidos-politicos.md): o histórico de nomes e fusões, os partidos nascidos de dissidências do PT, e a assinatura do PT na Constituição de 1988
@@ -104,7 +105,7 @@ No debate, mande o link da página, não um print: quem recebe pode conferir a f
 
 - [Além da grande mídia](alem-da-grande-midia.md): veículos, canais, jornalistas, influenciadores e perfis oficiais de políticos, fora do circuito das grandes emissoras e dos grandes jornais
 - [Bares e Pontos de Encontro](bares-e-pontos-de-encontro.md): lugares onde a esquerda se encontra, com endereço e fonte
-- [Comparação FHC x Lula e Dilma](comparacao-fhc-lula-dilma.md)
+- [Comparação FHC x Lula e Dilma](comparacao-fhc-lula-dilma.md): 50 números contra a tese de que o PT quebrou o país: de 2002 a 2014, a economia foi da 13ª à 7ª do mundo, e o salário mínimo, de 1,4 para 2,2 cestas básicas
 - [Frases e Pensamentos](frases-e-pensamentos.md)
 
 ---

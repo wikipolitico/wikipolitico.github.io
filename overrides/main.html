@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{#- Prévia do link no WhatsApp, no Telegram e nas redes; hooks/previa_do_link.py prepara os textos e a imagem -#}
+{% block extrahead %}
+  {% if page and page.meta and page.meta.previa %}
+    <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+    <meta property="og:site_name" content="{{ config.site_name }}">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:url" content="{{ page.canonical_url }}">
+    <meta property="og:title" content="{{ page.meta.previa.titulo }}">
+    <meta property="og:description" content="{{ page.meta.description }}">
+    <meta property="og:image" content="{{ page.meta.previa.imagem }}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ page.meta.previa.titulo }}">
+    <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+{% endblock %}
