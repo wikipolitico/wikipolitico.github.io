@@ -25,6 +25,7 @@
 - [Os ataques de Jones Manoel a Lula e Haddad](jones-manoel.md#os-ataques-a-lula-e-haddad): cada acusação com o veredito, do BPC às bets
 - [As acusações da campanha de Ciro Gomes](ciro-gomes.md#as-acusacoes-contra-haddad): Eunício em 2018 e o PDT no impeachment de Bolsonaro em 2020
 - [Os disparos no WhatsApp em 2018](eleicoes-2018.md#os-disparos-no-whatsapp): empresários pagaram mensagens em massa contra Haddad
+- [A mentira do "kit gay"](eleicoes-2018.md#a-mentira-do-kit-gay): o material contra a homofobia nunca chegou a uma escola, e o livro que Bolsonaro mostrou no Jornal Nacional nunca foi comprado pelo MEC
 
 ## Prefeito, candidato e entrevistado
 

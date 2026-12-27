@@ -21,6 +21,14 @@ As frases que mais aparecem nas discussões, cada uma com a página que a respon
 {: #faqueiro }
 - **"Lula é amigo do Maduro, que financiou o PT."** Veja [Maduro e a Venezuela](temas/maduro-e-a-venezuela.md): a acusação de Carvajal foi arquivada na Espanha por falta de provas, a delação dele nos EUA não cita Lula, e Lula não reconheceu a eleição de Maduro sem as atas.
 {: #maduro }
+- **"Lula pôs a culpa na mulher morta, que tinha R$ 256 milhões."** Veja [as mentiras sobre dona Marisa](temas/lula.md#sobre-dona-marisa): os R$ 256 milhões eram R$ 26 mil. O juiz do inventário se confundiu, Eduardo e Carlos Bolsonaro espalharam o número, e a Justiça mandou Regina Duarte se retratar. E quem assinou os papéis da cota do apartamento foi dona Marisa, como Moro escreveu na própria sentença. Lula disse o que estava nos documentos, e quem a pôs no banco dos réus foi a [Lava Jato](temas/farsa-da-lava-jato.md).
+{: #dona-marisa }
+- **"O PT distribuiu o kit gay nas escolas."** Veja [a mentira do "kit gay"](temas/eleicoes-2018.md#a-mentira-do-kit-gay): nada foi distribuído. Era um material contra a homofobia, para professores, e Dilma o suspendeu em 2011, antes que chegasse a qualquer escola. O livro que Bolsonaro mostrou no Jornal Nacional nunca fez parte dele nem foi comprado pelo MEC, e o TSE mandou apagar vídeos com essa mentira em 2018 e em 2022.
+{: #escola-sem-homofobia }
+- **"Lula vai fechar as igrejas."** Veja [a mentira das igrejas fechadas](temas/bolsonarismo-contra-o-estado-laico.md#a-mentira-das-igrejas-fechadas): foi Lula quem sancionou, em 2003, a lei que garante às igrejas o direito de abrir e de funcionar. O maior ciclo de crescimento das igrejas evangélicas no Brasil foi de meados dos anos 2000 a 2016, nos governos do PT, segundo estudo da USP. O TSE mandou [Flávio Bolsonaro](temas/flavio-bolsonaro.md) apagar essa mentira em 2022 e de novo em 2026.
+{: #igrejas }
+- **"Lula é antissemita e apoia o Hamas."** Veja [as mentiras sobre Lula e Gaza](temas/palestina-e-gaza.md#as-mentiras-sobre-lula-e-gaza): no próprio 7 de outubro de 2023, Lula se disse "chocado com os ataques terroristas realizados hoje contra civis em Israel", e em 2025 disse na ONU que os atentados do Hamas "são indefensáveis sob qualquer ângulo". O que ele condena é o massacre em Gaza, que a comissão de inquérito da ONU e a B'Tselem, organização israelense, também chamam de genocídio.
+{: #israel }
 
 ## Corrupção
 
@@ -62,12 +70,18 @@ As frases que mais aparecem nas discussões, cada uma com a página que a respon
 
 - **"O governo Lula é pior."** Veja a [Comparação Bolsonaro x Lula 3](comparacao-bolsonaro-lula3.md): 85 indicadores oficiais, com o que melhorou e o que piorou.
 {: #governo-lula }
+- **"Cadê a picanha que Lula prometeu?"** Veja [a picanha e o salário](comparacao-bolsonaro-lula3.md#a-picanha-e-o-salario): nos três últimos anos de Bolsonaro, a picanha subiu 38%, bem mais que a inflação. Com Lula, de 2023 a novembro de 2026, subiu 13%, menos que a inflação, mesmo com a alta de 2026. O salário mínimo de 2026 compra 18% mais picanha que o de 2022.
+{: #picanha }
 - **"Lula quebrou as contas e aumentou a dívida."** Veja [quem cumpriu a regra fiscal](comparacao-bolsonaro-lula3.md#quem-cumpriu-a-regra-fiscal): Bolsonaro gastou R$ 794,9 bilhões acima do teto de gastos em quatro anos, R$ 287 bilhões sem contar 2020, o ano da pandemia, e mudou a Constituição para gastar mais em 2021 e no ano da eleição. Lula trocou o teto pelo [arcabouço fiscal](temas/arcabouco-fiscal.md) e cumpriu a meta em 2024 e 2025. Em 2025, a maior parte do que ficou fora da meta eram precatórios que Bolsonaro tinha adiado. A dívida subiu por causa dos juros: sem eles, teria caído nos três primeiros anos do Lula 3 (ver [por que a dívida subiu](comparacao-bolsonaro-lula3.md#por-que-a-divida-subiu)).
 {: #divida }
 - **"Lula criou 37 impostos."** Veja [Os impostos do Lula 3](temas/impostos-do-lula-3.md): o número vem de uma lista da Exame em que 10 itens nunca valeram e outros são a reforma tributária e a volta dos impostos que Bolsonaro zerou na eleição. A maior parte do resto recai sobre fundos dos super-ricos, offshores, bancos, bets e multinacionais, e 10 milhões de pessoas deixaram de pagar Imposto de Renda em 2026.
 {: #37-impostos }
+- **"Lula ia taxar o Pix."** Veja [o Pix nunca foi taxado](temas/impostos-do-lula-3.md#o-pix-nunca-foi-taxado): a regra de 2025 não criava imposto, só mandava os bancos digitais informarem à Receita o que os bancos já informavam. Quem falou em cobrar imposto do Pix foi [Paulo Guedes](temas/poupados-pela-justica.md#paulo-guedes), ministro de Bolsonaro, em 2020. A mentira derrubou a regra por sete meses e, segundo a Receita, ajudou o PCC. A regra voltou em agosto de 2025, e o Pix continua sem imposto.
+{: #pix }
 - **"O trabalhador custa o dobro do que recebe."** Veja [o trabalhador não custa o dobro](temas/politicas-publicas.md#o-trabalhador-nao-custa-o-dobro): a conta chama de custo o 13º, as férias e o FGTS, que são do trabalhador. Segundo o Dieese, os encargos de verdade são 25,1% da remuneração.
 {: #custo-do-trabalhador }
+- **"Quem recebe Bolsa Família não quer trabalhar."** Veja [quem recebe Bolsa Família trabalha](temas/politicas-publicas.md#quem-recebe-bolsa-familia-trabalha): de janeiro de 2023 a julho de 2026, o país criou 5,38 milhões de empregos com carteira, já descontadas as demissões, e 4,58 milhões ficaram com gente do programa, segundo a FGV. Quase metade dos atendidos é criança ou adolescente. Até [Flávio Bolsonaro](temas/flavio-bolsonaro.md), que chamava o programa de "bolsa-farelo", admitiu em 2026: "É um erro isso".
+{: #bolsa-familia }
 - **"Haddad é o Taxad."** Veja [Fernando Haddad](temas/fernando-haddad.md): na Fazenda, ele conduziu a isenção do Imposto de Renda para quem ganha até R$ 5 mil, e o "37 impostos" é uma lista em que 10 itens nunca valeram.
 {: #haddad }
 - **"Lula defende bandido."** Veja as [penas mais duras no governo Lula](temas/politicas-publicas.md#penas-mais-duras-no-governo-lula): feminicídio com até 40 anos, estupro de vulnerável com até 18, líderes de facção com até 40, e o veto ao projeto que aliviava as penas dos golpistas.
