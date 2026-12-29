@@ -2,7 +2,7 @@
 
 !!! abstract "Resumo"
 
-    Ministro do STF de 2006 a 2023, indicado por Lula, e ministro da Justiça de Lula de 2024 a 2026. Foi o revisor do [mensalão](../farsa-do-mensalao.md) e votou para absolver José Dirceu da acusação de corrupção ativa, porque a participação dele era "deduzida a partir de meras ilações e conjecturas". Como presidente do STF, comandou em 2016 o julgamento do impeachment de Dilma no Senado e aceitou votar em separado a perda dos direitos políticos, que ela manteve.
+    Ministro do STF de 2006 a 2023, indicado por Lula, e ministro da Justiça de Lula de 2024 a 2026. Foi o revisor do [mensalão](../farsa-do-mensalao.md) e votou para absolver José Dirceu da acusação de corrupção ativa, porque a participação dele era "deduzida a partir de meras ilações ou simples conjecturas". Como presidente do STF, comandou em 2016 o julgamento do impeachment de Dilma no Senado e aceitou votar em separado a perda dos direitos políticos, que ela manteve.
 
     Em 2018, autorizou Lula, preso, a dar entrevista à Folha e votou a favor do habeas corpus dele. Em 2019, votou contra a prisão depois da segunda instância. Em 2020, garantiu à defesa de Lula acesso às mensagens entre Sergio Moro e os procuradores da [Lava Jato](../farsa-da-lava-jato.md), apreendidas na Operação Spoofing, e em 2021 votou para declarar Moro parcial.
 
@@ -17,7 +17,7 @@
 
 ## O mensalão
 
-- **04/10/2012 — a absolvição de Dirceu:** como revisor, divergiu do relator, [Joaquim Barbosa](joaquim-barbosa.md), e votou para absolver Dirceu da acusação de corrupção ativa. Disse que a participação dele era "deduzida a partir de meras ilações e conjecturas" e que o Ministério Público, a quem cabia provar, não provou ([Conjur, 04/10/2012](https://www.conjur.com.br/2012-out-04/mp-nao-provou-acao-dirceu-mensalao-decide-lewandowski/)).
+- **04/10/2012 — a absolvição de Dirceu:** como revisor, divergiu do relator, [Joaquim Barbosa](joaquim-barbosa.md), e votou para absolver Dirceu da acusação de corrupção ativa. Disse que a participação dele era "deduzida a partir de meras ilações ou simples conjecturas" (📄 [acórdão da Ação Penal 470, p. 4879, via Migalhas](https://www.migalhas.com.br/arquivo_artigo/art20130423-05.pdf#page=4879)) e que o Ministério Público, a quem cabia provar, não provou ([Conjur, 04/10/2012](https://www.conjur.com.br/2012-out-04/mp-nao-provou-acao-dirceu-mensalao-decide-lewandowski/)).
 - **18/09/2013:** estava entre os seis votos que admitiram os embargos infringentes, o recurso que deu a 12 condenados o direito de rever parte das penas ([Migalhas, 18/09/2013](https://www.migalhas.com.br/quentes/186669/stf-decide-pelo-cabimento-dos-infringentes-no-mensalao)).
 - **27/02/2014:** votou para absolver Dirceu, José Genoino e outros seis réus do crime de quadrilha, por 6 a 5 ([Agência Câmara, 27/02/2014](https://www.camara.leg.br/noticias/427724-maioria-do-stf-absolve-dirceu-e-genoino-por-formacao-de-quadrilha)).
 
