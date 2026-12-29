@@ -1,0 +1,9 @@
+{#- Botões do rodapé, tirados de extra.social no mkdocs.yml, com o nome escrito: só o ícone, como no Material, não se nota -#}
+<div class="md-social">
+  {% for social in config.extra.social %}
+    <a class="wp-canal" href="{{ social.link }}" target="_blank" rel="noopener">
+      {% include ".icons/" ~ social.icon ~ ".svg" %}
+      {{ social.name }}
+    </a>
+  {% endfor %}
+</div>

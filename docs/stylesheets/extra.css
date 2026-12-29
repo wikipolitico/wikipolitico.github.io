@@ -37,6 +37,34 @@
   content: "🕐 ";
 }
 
+/* Canal do YouTube no rodapé */
+.md-footer-meta .md-social {
+  align-items: center;
+  margin: 0 0.6rem;
+}
+
+html .md-footer-meta.md-typeset .wp-canal {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #fff;
+  background: #c00;
+}
+
+html .md-footer-meta.md-typeset .wp-canal:is(:hover, :focus-visible) {
+  background: #e00000;
+}
+
+.wp-canal svg {
+  width: 1.5em;
+  height: 1.5em;
+  fill: currentColor;
+}
+
 /* Item destacado quando se chega a ele por um link */
 li:target {
   background: var(--md-accent-fg-color--transparent);

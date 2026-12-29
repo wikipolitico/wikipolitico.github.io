@@ -10,6 +10,11 @@ copyright: >-
   <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="license">licença CC BY-SA 4.0</a>
 
 extra:
+  # botões no rodapé de todas as páginas (overrides/partials/social.html)
+  social:
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/@wikipolitico
+      name: Canal no YouTube
   analytics:
     provider: custom
     property: wikipolitico
