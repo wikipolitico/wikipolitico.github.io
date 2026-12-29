@@ -11,6 +11,9 @@ nas metatags que overrides/main.html escreve. Este hook prepara os três:
   buscadores;
 - imagem: um cartão com o título, desenhado no build em assets/previas/.
 
+Os endereços curtos e os antigos (plugin redirects, no mkdocs.yml) levam a prévia
+da página que abrem, porque o WhatsApp não segue o redirecionamento.
+
 O WhatsApp mostra uma ou duas linhas da descrição, cerca de 80 caracteres. Por
 isso o começo da frase é o que conta.
 """
@@ -44,6 +47,7 @@ RE_TITULO = re.compile(r"^# (.+)$", re.M)
 
 _frases = {}  # página → frase nas listas
 _titulos = {}  # página → título, para desenhar os cartões no fim
+_metas = {}  # página → metatags da prévia, para os redirecionamentos
 
 
 def _texto(markdown):
@@ -71,6 +75,7 @@ def _comeco(markdown):
 
 def on_pre_build(config, **kwargs):
     _titulos.clear()
+    _metas.clear()
     _frases.clear()
     indices = [DOCS / "index.md", *sorted((DOCS / "temas").rglob("index.md"))]
     for formato in RE_FRASES:
@@ -101,6 +106,19 @@ def on_page_markdown(markdown, page, config, files):
         "titulo": html.escape(titulo),
         "imagem": f"{config['site_url']}{PASTA}/{pagina.removesuffix('.md')}.png",
     }
+    previa = page.meta["previa"]
+    _metas[pagina] = (
+        f"<title>{previa['titulo']} - {config['site_name']}</title>\n"
+        f'    <meta name="description" content="{page.meta["description"]}">\n'
+        f'    <meta property="og:site_name" content="{config["site_name"]}">\n'
+        f'    <meta property="og:url" content="{page.canonical_url}">\n'
+        f'    <meta property="og:title" content="{previa["titulo"]}">\n'
+        f'    <meta property="og:description" content="{page.meta["description"]}">\n'
+        f'    <meta property="og:image" content="{previa["imagem"]}">\n'
+        '    <meta property="og:image:width" content="1200">\n'
+        '    <meta property="og:image:height" content="630">\n'
+        '    <meta name="twitter:card" content="summary_large_image">'
+    )
     return markdown
 
 
@@ -151,3 +169,9 @@ def on_post_build(config, **kwargs):
         destino = Path(config["site_dir"]) / PASTA / f"{pagina.removesuffix('.md')}.png"
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_bytes(_cartao(titulo))
+    for origem, destino in config.plugins["redirects"].config["redirect_maps"].items():
+        arquivo = Path(config["site_dir"]) / origem.removesuffix(".md") / "index.html"
+        pagina = arquivo.read_text(encoding="utf-8")
+        metas = _metas[destino.partition("#")[0]]
+        pagina = pagina.replace("<title>Redirecting...</title>", metas).replace('lang="en"', 'lang="pt-BR"')
+        arquivo.write_text(pagina, encoding="utf-8")

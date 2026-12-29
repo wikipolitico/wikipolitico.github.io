@@ -77,6 +77,9 @@ plugins:
       fallback_to_build_date: true
   - redirects:
       redirect_maps:
+        # endereço curto, para dizer em vídeo: wikipolitico.com.br/mensalao
+        mensalao.md: temas/farsa-do-mensalao.md
+        # endereços antigos
         temas/teorias-conspiratorias.md: temas/mortes-suspeitas.md
         temas/cpmi-das-fake-news-2020.md: temas/eleicoes-2018.md#a-cpmi-das-fake-news-2020
         midias-alternativas.md: alem-da-grande-midia.md
