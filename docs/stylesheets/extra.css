@@ -77,6 +77,36 @@ li:target .wp-resposta {
   fill: currentColor;
 }
 
+/* Vídeo do canal: a capa leva ao YouTube e fica ao lado do texto */
+.wp-video {
+  display: flow-root;
+}
+
+.wp-video__capa {
+  position: relative;
+  float: left;
+  width: min(8rem, 36%);
+  margin: 0.2rem 1rem 0.2rem 0;
+}
+
+.md-typeset .wp-video__capa img {
+  display: block;
+  width: 100%;
+  border-radius: 0.3rem;
+}
+
+/* Botão de tocar, sobre a foto da capa */
+.wp-video__capa::after {
+  content: "";
+  position: absolute;
+  top: 37%;
+  left: 50%;
+  width: 2.2rem;
+  height: 2.2rem;
+  transform: translate(-50%, -50%);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill-opacity='.72'/%3E%3Cpath fill='%23fff' d='M19 14v20l16-10z'/%3E%3C/svg%3E");
+}
+
 /* Grupos de "Temas" da página inicial, fechados no celular */
 .md-typeset .wp-grupo {
   margin: 0;
