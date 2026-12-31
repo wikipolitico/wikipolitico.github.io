@@ -13,7 +13,7 @@ search:
 
 ## Em vídeo
 
-A série *A farsa do mensalão*, do [canal do Wiki Político no YouTube](https://www.youtube.com/@WikiPolitico), em episódios de três minutos, com as fontes na tela e na descrição:
+A série *A farsa do mensalão*, do [canal do Wiki Político no YouTube](https://www.youtube.com/@WikiPolitico), tem episódios de três minutos, com as fontes na tela e na descrição. [Assista a todos em sequência](https://www.youtube.com/playlist?list=PLb-fBFtfQF78) ou escolha um:
 
 - [![Capa do vídeo, com o plenário do STF em 2012 e a pergunta "Cadê a mesada?"](../assets/videos/mensalao-cade-a-mesada.webp){ width="432" height="768" loading="lazy" }](https://www.youtube.com/shorts/CxqBKtrBWF8){ .wp-video__capa } [**Mensalão: cadê a mesada?** – Wiki Político, 29/12/2026](https://www.youtube.com/shorts/CxqBKtrBWF8): "mensalão" quer dizer mesada para deputado votar com o governo, e ela não aparece [no relatório da CPI do Mensalão](#cpi-sem-mesada), [nas testemunhas](#sem-testemunha), [nas votações](#votos-e-saques) nem [na palavra do procurador que assinou a denúncia](#procurador-da-denuncia)
 - [![Capa do vídeo, com o plenário do STF em 2011, o carimbo "Segredo" e o título "Inquérito 2474"](../assets/videos/inquerito-2474.webp){ width="432" height="768" loading="lazy" }](https://www.youtube.com/shorts/WMvXi40PSjs){ .wp-video__capa } [**Inquérito 2474: o que o STF não deixou a defesa do mensalão ler** – Wiki Político, 30/12/2026](https://www.youtube.com/shorts/WMvXi40PSjs): o relator, [Joaquim Barbosa](stf/joaquim-barbosa.md#o-inquerito-2474), negou [a leitura a três réus](#sigilo-do-2474) e garantiu ao plenário que ali "não tem nada" do mensalão. O inquérito tratava [da mesma verba](#visanet-no-2474) que serviu para condenar o petista Henrique Pizzolato
