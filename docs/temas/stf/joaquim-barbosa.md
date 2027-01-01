@@ -31,7 +31,7 @@
 
 ## Depois do STF
 
-- **2018:** filiou-se ao PSB em 06/05 para disputar a Presidência e desistiu dois dias depois. No segundo turno, declarou apoio a Fernando Haddad ([Wikipedia](https://pt.wikipedia.org/wiki/Joaquim_Barbosa)).
+- **2018:** filiou-se ao PSB em 06/04, cotado para disputar a Presidência, e desistiu em 08/05, um mês depois ([Agência Pública, 27/04/2018](https://apublica.org/checagem/2018/04/truco-7-verdades-e-5-mentiras-de-correntes-sobre-joaquim-barbosa/); [Jornal do Brasil, 08/05/2018](https://www.jb.com.br/pais/noticias/2018/05/08/joaquim-barbosa-anuncia-desistencia-de-concorrer-a-eleicao-pelo-twitter.html)). Na véspera do segundo turno, declarou voto no [candidato do PT](../fernando-haddad.md), contra Bolsonaro: "Pela primeira vez em 32 anos de exercício do direito de voto, um candidato me inspira medo. Por isso, votarei em Fernando Haddad" ([Brasil 247, 27/10/2018](https://www.brasil247.com/poder/urgente-joaquim-barbosa-abre-voto-em-haddad)).
 - **27/09/2022 — o voto em Lula:** a pedido de Geraldo Alckmin, gravou 12 vídeos para a campanha de Lula. Defendeu a segurança das urnas, chamou Bolsonaro de perigo para a democracia e disse que Lula era o único capaz de derrotá-lo ([Estado de Minas, 27/09/2022](https://www.em.com.br/app/noticia/politica/2022/09/27/interna_politica,1398502/joaquim-barbosa-algoz-do-pt-no-mensalao-declara-voto-em-lula-e-critica-bo.shtml)).
 - **2026:** filiou-se à Democracia Cristã e anunciou pré-candidatura a presidente, mas desistiu em julho ([Wikipedia](https://pt.wikipedia.org/wiki/Joaquim_Barbosa)).
 
